@@ -1,0 +1,20 @@
+{
+  "name": "student-management-backend",
+  "version": "1.0.0",
+  "description": "Express and MongoDB backend for a Student Management System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongodb": "^7.9.1",
+    "mongoose": "^8.24.11"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
